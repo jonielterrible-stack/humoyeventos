@@ -217,6 +217,7 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({
                   alt="¡Humo Aéreo en todos los colores! Cañones de humo aéreo vertical de 1 a 9 disparos simultáneos para bodas y eventos en Talavera de la Reina, Madrid y toda España"
                   title="¡Humo Aéreo en todos los colores! Tú eliges cuánta cantidad de humo quieres - Humo Y Efectos"
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto max-h-[520px] object-contain block group-hover:scale-101 transition-transform duration-300"
                 />
               </div>
@@ -515,6 +516,7 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({
                   alt="Cañones de Confeti Multicolor y Confeti de Mariposas de seda para bodas y eventos especiales de Humo Y Efectos"
                   title="Confeti Multicolor y Confeti de Mariposas para Bodas - Humo Y Efectos"
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto max-h-[520px] object-contain block group-hover:scale-101 transition-transform duration-300"
                 />
               </div>
@@ -657,6 +659,7 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({
                   alt="Máquinas de Chispas Frías Sparkulars para bodas con columnas de fuego frío brillante iluminando a los novios"
                   title="Máquinas de Chispas Frías (Fuentes Sparkulars) - Humo Y Efectos"
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto max-h-[520px] object-contain block group-hover:scale-101 transition-transform duration-300"
                 />
               </div>
@@ -762,6 +765,7 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({
                   alt="Máquinas de Humo Bajo y Niebla Baja para vals nupcial sobre las nubes en bodas de Humo Y Efectos"
                   title="Máquinas de Humo Bajo / Niebla Baja para Bailes Nupciales - Humo Y Efectos"
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto max-h-[520px] object-contain block group-hover:scale-101 transition-transform duration-300"
                 />
               </div>
@@ -852,6 +856,7 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({
                     alt="Cabina DJ profesional con sonido PA e iluminación robotizada para bodas y fiestas"
                     title="Alquiler de Sonido Profesional, Luces y DJ - Humo Y Efectos"
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-neutral-950/85 via-neutral-950/25 to-transparent" />

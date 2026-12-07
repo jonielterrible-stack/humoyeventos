@@ -96,6 +96,8 @@ export const AerialSafetyAndPaletteCard: React.FC<AerialSafetyAndPaletteCardProp
                 src={assetUrl('/assets/aistudio/IMG-20261024-WA0020_cb7a103d.jpg')}
                 alt="¡Humo Aéreo en todos los colores! Tú eliges cuánta cantidad de humo quieres - Paleta Oficial 10 Colores Humo Y Efectos"
                 title="Paleta Oficial de Colores Humo Aéreo - Humo Y Efectos"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto max-h-[580px] sm:max-h-[640px] object-contain rounded-2xl mx-auto shadow-2xl transition-transform duration-300 group-hover:scale-[1.005]"
               />
               <button
@@ -297,6 +299,8 @@ export const AerialSafetyAndPaletteCard: React.FC<AerialSafetyAndPaletteCardProp
               src={assetUrl('/assets/aistudio/Humo_A_reo_en_Todos_los_Colores_b74ac735.png')}
               alt="Cartel Visual Oficial de Humo Aéreo en todos los colores"
               title="Cartel Oficial Humo Aéreo Sbruffo Smoke 40"
+              loading="lazy"
+              decoding="async"
               className="max-w-full max-h-[85vh] object-contain rounded-2xl shadow-2xl"
             />
           </div>

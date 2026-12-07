@@ -609,6 +609,8 @@ export const TestimonialsSection: React.FC = () => {
                 src={modalImage.src}
                 alt={modalImage.alt}
                 title={modalImage.title}
+                loading="lazy"
+                decoding="async"
                 className="max-h-[72vh] max-w-full w-auto h-auto object-contain mx-auto rounded-xl shadow-lg"
               />
             </div>
